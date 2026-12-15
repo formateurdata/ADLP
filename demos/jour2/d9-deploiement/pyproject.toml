@@ -1,0 +1,16 @@
+[project]
+name = "d9-deploiement"
+version = "1.0.0"
+description = "Démonstration D9 : le ResNet18 des 37 races derrière une API FastAPI"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "torch",
+    "torchvision",
+    "pillow",
+]
+
+[tool.uv]
+package = false

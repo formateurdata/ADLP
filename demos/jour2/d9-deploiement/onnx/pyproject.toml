@@ -1,0 +1,16 @@
+[project]
+name = "d9-deploiement-onnx"
+version = "1.0.0"
+description = "Démonstration D9, étape 5 : la même API, servie par ONNX Runtime, sans PyTorch"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "onnxruntime",
+    "numpy",
+    "pillow",
+]
+
+[tool.uv]
+package = false
