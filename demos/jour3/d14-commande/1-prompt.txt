@@ -1,0 +1,6 @@
+Ajoute une page « a-propos » à l'application web :
+- une route dans app.py
+- un gabarit dans templates/, sur le modèle de index.html
+- un lien vers la page depuis l'accueil
+Elle affiche : une présentation de l'application.
+Lance l'application et vérifie que la page s'affiche.

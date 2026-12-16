@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": ["Bash(uv run *)"],
+    "ask":   ["Bash(git push *)"],
+    "deny":  ["Read(./.env)"]
+  },
+  "hooks": {
+    "PostToolUse": [{
+      "matcher": "Edit|Write",
+      "hooks": [{
+        "type": "command",
+        "command": "uvx ruff format ."
+      }]
+    }]
+  }
+}

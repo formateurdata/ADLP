@@ -1,0 +1,1 @@
+CLE_SERVICE=valeur-factice-pour-la-demonstration

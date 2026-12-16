@@ -1,0 +1,9 @@
+# R · Rôle
+Tu es conseiller au service client d'une boutique d'électronique en ligne.
+
+# T · Tâche
+Réponds à ce client :
+« J'ai reçu le casque de ma commande 48213 le 2 décembre. Il ne s'allume pas, même après une nuit en charge. Je souhaite être remboursé. »
+
+# F · Format
+Un courriel de 100 mots au plus, ton courtois.

@@ -1,0 +1,27 @@
+[project]
+name = "atelier4-api"
+version = "1.0.0"
+description = "Atelier 4 : le ResNet18 des 37 races derrière une API FastAPI"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",   # pour recevoir un fichier dans une requête
+    "torch",
+    "torchvision",
+    "pillow",
+]
+
+[tool.uv]
+package = false
+
+# Sous Linux, la version de torch par défaut embarque CUDA (plusieurs Go) :
+# on prend la version pour processeur seul. Mac et Windows ne sont pas concernés.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

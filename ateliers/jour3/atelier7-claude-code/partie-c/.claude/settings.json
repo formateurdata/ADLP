@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": ["Bash(uv run *)"],
+    "ask":   ["Bash(git push *)"],
+    "deny":  ["Read(./.env)"]
+  },
+  "hooks": {
+    "PreToolUse": [{
+      "matcher": "Edit|Write",
+      "hooks": [{
+        "type": "command",
+        "command": "uv run -q --no-project \"$CLAUDE_PROJECT_DIR/.claude/hooks/proteger_api.py\""
+      }]
+    }],
+    "PostToolUse": [{
+      "matcher": "Edit|Write",
+      "hooks": [{
+        "type": "command",
+        "command": "uvx ruff format ."
+      }]
+    }]
+  }
+}
