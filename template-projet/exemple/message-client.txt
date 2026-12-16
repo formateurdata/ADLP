@@ -1,0 +1,10 @@
+Objet : écart sur Base Alpha Entreprise
+
+Bonjour,
+
+Vous nous annoncez un manque de 4 licences sur Base Alpha Entreprise. Je ne comprends pas ce chiffre : srv-bdd-03 est un serveur de recette, il ne devrait pas être compté. Pour Serveur Web Gamma, vous avez bien laissé la recette de côté.
+
+Par ailleurs, pouvez-vous nous confirmer que ce chiffre est définitif ? Je dois le présenter au comité budget.
+
+Merci d'avance,
+Claire

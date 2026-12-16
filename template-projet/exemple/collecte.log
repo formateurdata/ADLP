@@ -1,0 +1,12 @@
+2026-11-30 02:00:01 INFO  collecte démarrée, 13 serveurs à interroger
+2026-11-30 02:00:04 INFO  srv-bdd-01 connexion SSH réussie, 16 coeurs relevés
+2026-11-30 02:00:07 INFO  srv-bdd-02 connexion SSH réussie, 16 coeurs relevés
+2026-11-30 02:00:10 INFO  srv-bdd-03 connexion SSH réussie, 8 coeurs relevés
+2026-11-30 02:00:13 INFO  srv-bdd-04 connexion SSH réussie
+2026-11-30 02:00:14 ERROR srv-bdd-04 dmidecode: /dev/mem: Permission denied
+2026-11-30 02:00:14 WARN  srv-bdd-04 nombre de coeurs non relevé, champ laissé vide
+2026-11-30 02:00:17 INFO  srv-bdd-05 connexion SSH réussie, 8 coeurs relevés
+2026-11-30 02:00:47 ERROR srv-bdd-06 ssh: connect to host srv-bdd-06 port 22: Connection timed out
+2026-11-30 02:00:47 WARN  srv-bdd-06 dernière collecte conservée : 2025-02-14
+2026-11-30 02:01:12 INFO  7 autres serveurs : connexion SSH réussie, coeurs relevés
+2026-11-30 02:01:12 INFO  collecte terminée : 11 serveurs complets, 1 incomplet, 1 injoignable

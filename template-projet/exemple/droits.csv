@@ -1,0 +1,5 @@
+contrat;produit;metrique;quantite;fin_de_support
+C-001;Base Alpha Entreprise;coeur avec coefficient;16;2027-03-31
+C-002;Base Alpha Standard;serveur;3;2027-03-31
+C-003;Serveur Web Gamma;serveur;3;2027-06-30
+C-004;Suite Delta;utilisateur nommé;100;2026-12-31
